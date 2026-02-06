@@ -12,7 +12,8 @@ class ProductController extends Controller
      */
     public function index()
     {
-        //
+        // Retorna la vista index.blade.php que está en la carpeta products
+        return view('products.index');
     }
 
     /**
@@ -20,7 +21,8 @@ class ProductController extends Controller
      */
     public function create()
     {
-        //
+        // Retorna la vista create.blade.php
+        return view('products.create');
     }
 
     /**
@@ -44,7 +46,8 @@ class ProductController extends Controller
      */
     public function edit(Product $product)
     {
-        //
+        // Retorna la vista edit.blade.php
+        return view('products.edit');
     }
 
     /**
